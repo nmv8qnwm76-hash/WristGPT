@@ -8,6 +8,9 @@
 
 /* Begin PBXBuildFile section */
 		AD9F5A87300E9C3300A920DD /* WristGPT Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = AD9F5A86300E9C3300A920DD /* WristGPT Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		ADDB615F300EB7F3007133DD /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ADDB615E300EB7F3007133DD /* WidgetKit.framework */; };
+		ADDB6161300EB7F3007133DD /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ADDB6160300EB7F3007133DD /* SwiftUI.framework */; };
+		ADDB616E300EB7F4007133DD /* WristGPTComplicationExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = ADDB615C300EB7F2007133DD /* WristGPTComplicationExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -32,6 +35,13 @@
 			remoteGlobalIDString = AD9F5A85300E9C3300A920DD;
 			remoteInfo = "WristGPT Watch App";
 		};
+		ADDB616C300EB7F4007133DD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD9F5A7A300E9C3200A920DD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ADDB615B300EB7F2007133DD;
+			remoteInfo = WristGPTComplicationExtension;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -44,6 +54,15 @@
 			);
 			name = "Embed Watch Content";
 		};
+		ADDB616F300EB7F4007133DD /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				ADDB616E300EB7F4007133DD /* WristGPTComplicationExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
@@ -51,11 +70,34 @@
 		AD9F5A86300E9C3300A920DD /* WristGPT Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WristGPT Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		AD9F5A95300E9C3400A920DD /* WristGPT Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WristGPT Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		AD9F5A9F300E9C3400A920DD /* WristGPT Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WristGPT Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADDB615C300EB7F2007133DD /* WristGPTComplicationExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WristGPTComplicationExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADDB615E300EB7F3007133DD /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		ADDB6160300EB7F3007133DD /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		ADDB6172300EB7F4007133DD /* Exceptions for "WristGPTComplication" folder in "WristGPTComplicationExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = ADDB615B300EB7F2007133DD /* WristGPTComplicationExtension */;
+		};
+		ADDB6175300EBEC8007133DD /* Exceptions for "WristGPT Watch App" folder in "WristGPT Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"WristGPT-Watch-App-Info.plist",
+			);
+			target = AD9F5A85300E9C3300A920DD /* WristGPT Watch App */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AD9F5A8A300E9C3300A920DD /* WristGPT Watch App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ADDB6175300EBEC8007133DD /* Exceptions for "WristGPT Watch App" folder in "WristGPT Watch App" target */,
+			);
 			path = "WristGPT Watch App";
 			sourceTree = "<group>";
 		};
@@ -67,6 +109,14 @@
 		AD9F5AA2300E9C3400A920DD /* WristGPT Watch AppUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "WristGPT Watch AppUITests";
+			sourceTree = "<group>";
+		};
+		ADDB6162300EB7F3007133DD /* WristGPTComplication */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ADDB6172300EB7F4007133DD /* Exceptions for "WristGPTComplication" folder in "WristGPTComplicationExtension" target */,
+			);
+			path = WristGPTComplication;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -87,6 +137,13 @@
 			files = (
 			);
 		};
+		ADDB6159300EB7F2007133DD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				ADDB6161300EB7F3007133DD /* SwiftUI.framework in Frameworks */,
+				ADDB615F300EB7F3007133DD /* WidgetKit.framework in Frameworks */,
+			);
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -96,6 +153,8 @@
 				AD9F5A8A300E9C3300A920DD /* WristGPT Watch App */,
 				AD9F5A98300E9C3400A920DD /* WristGPT Watch AppTests */,
 				AD9F5AA2300E9C3400A920DD /* WristGPT Watch AppUITests */,
+				ADDB6162300EB7F3007133DD /* WristGPTComplication */,
+				ADDB615D300EB7F2007133DD /* Frameworks */,
 				AD9F5A81300E9C3300A920DD /* Products */,
 			);
 			sourceTree = "<group>";
@@ -107,8 +166,18 @@
 				AD9F5A86300E9C3300A920DD /* WristGPT Watch App.app */,
 				AD9F5A95300E9C3400A920DD /* WristGPT Watch AppTests.xctest */,
 				AD9F5A9F300E9C3400A920DD /* WristGPT Watch AppUITests.xctest */,
+				ADDB615C300EB7F2007133DD /* WristGPTComplicationExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		ADDB615D300EB7F2007133DD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ADDB615E300EB7F3007133DD /* WidgetKit.framework */,
+				ADDB6160300EB7F3007133DD /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -138,8 +207,12 @@
 				AD9F5A82300E9C3300A920DD /* Sources */,
 				AD9F5A83300E9C3300A920DD /* Frameworks */,
 				AD9F5A84300E9C3300A920DD /* Resources */,
+				ADDB616F300EB7F4007133DD /* Embed Foundation Extensions */,
 			);
 			buildRules = (
+			);
+			dependencies = (
+				ADDB616D300EB7F4007133DD /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				AD9F5A8A300E9C3300A920DD /* WristGPT Watch App */,
@@ -191,6 +264,24 @@
 			productReference = AD9F5A9F300E9C3400A920DD /* WristGPT Watch AppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		ADDB615B300EB7F2007133DD /* WristGPTComplicationExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ADDB6173300EB7F4007133DD /* Build configuration list for PBXNativeTarget "WristGPTComplicationExtension" */;
+			buildPhases = (
+				ADDB6158300EB7F2007133DD /* Sources */,
+				ADDB6159300EB7F2007133DD /* Frameworks */,
+				ADDB615A300EB7F2007133DD /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				ADDB6162300EB7F3007133DD /* WristGPTComplication */,
+			);
+			name = WristGPTComplicationExtension;
+			productName = WristGPTComplicationExtension;
+			productReference = ADDB615C300EB7F2007133DD /* WristGPTComplicationExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -215,6 +306,9 @@
 						CreatedOnToolsVersion = 27.0;
 						TestTargetID = AD9F5A85300E9C3300A920DD;
 					};
+					ADDB615B300EB7F2007133DD = {
+						CreatedOnToolsVersion = 27.0;
+					};
 				};
 			};
 			buildConfigurationList = AD9F5A7D300E9C3200A920DD /* Build configuration list for PBXProject "WristGPT" */;
@@ -235,6 +329,7 @@
 				AD9F5A85300E9C3300A920DD /* WristGPT Watch App */,
 				AD9F5A94300E9C3400A920DD /* WristGPT Watch AppTests */,
 				AD9F5A9E300E9C3400A920DD /* WristGPT Watch AppUITests */,
+				ADDB615B300EB7F2007133DD /* WristGPTComplicationExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -260,6 +355,11 @@
 			files = (
 			);
 		};
+		ADDB615A300EB7F2007133DD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -274,6 +374,11 @@
 			);
 		};
 		AD9F5A9B300E9C3400A920DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		ADDB6158300EB7F2007133DD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
 			);
@@ -295,6 +400,11 @@
 			isa = PBXTargetDependency;
 			target = AD9F5A85300E9C3300A920DD /* WristGPT Watch App */;
 			targetProxy = AD9F5AA0300E9C3400A920DD /* PBXContainerItemProxy */;
+		};
+		ADDB616D300EB7F4007133DD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ADDB615B300EB7F2007133DD /* WristGPTComplicationExtension */;
+			targetProxy = ADDB616C300EB7F4007133DD /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -420,8 +530,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "WristGPT-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = WristGPT;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
@@ -452,8 +564,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "WristGPT-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = WristGPT;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
@@ -483,6 +597,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
 				INFOPLIST_KEY_CFBundleDisplayName = WristGPT;
 				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				MARKETING_VERSION = 1.0;
@@ -500,6 +615,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
 				INFOPLIST_KEY_CFBundleDisplayName = WristGPT;
 				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				MARKETING_VERSION = 1.0;
@@ -519,6 +635,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "App.WristGPT-Watch-AppTests";
@@ -541,6 +658,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "App.WristGPT-Watch-AppTests";
@@ -563,6 +681,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "App.WristGPT-Watch-AppUITests";
@@ -584,6 +703,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "App.WristGPT-Watch-AppUITests";
@@ -596,6 +716,73 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 4;
 				TEST_TARGET_NAME = "WristGPT Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		ADDB6170300EB7F4007133DD /* Debug configuration for PBXNativeTarget "WristGPTComplicationExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WristGPTComplication/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WristGPTComplication;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = App.WristGPT.watchkitapp.WristGPTComplication;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		ADDB6171300EB7F4007133DD /* Release configuration for PBXNativeTarget "WristGPTComplicationExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5X4Y27H38M;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WristGPTComplication/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WristGPTComplication;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = App.WristGPT.watchkitapp.WristGPTComplication;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
 				VALIDATE_PRODUCT = YES;
 				WATCHOS_DEPLOYMENT_TARGET = 27.0;
 			};
@@ -641,6 +828,14 @@
 			buildConfigurations = (
 				AD9F5AB2300E9C3400A920DD /* Debug configuration for PBXNativeTarget "WristGPT Watch AppUITests" */,
 				AD9F5AB3300E9C3400A920DD /* Release configuration for PBXNativeTarget "WristGPT Watch AppUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		ADDB6173300EB7F4007133DD /* Build configuration list for PBXNativeTarget "WristGPTComplicationExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADDB6170300EB7F4007133DD /* Debug configuration for PBXNativeTarget "WristGPTComplicationExtension" */,
+				ADDB6171300EB7F4007133DD /* Release configuration for PBXNativeTarget "WristGPTComplicationExtension" */,
 			);
 			defaultConfigurationName = Release;
 		};
